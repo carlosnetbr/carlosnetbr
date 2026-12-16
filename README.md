@@ -20,7 +20,7 @@
 
 ## Sobre
 
-Analista de Redes, graduado em Defesa Cibernética, com atuação em Redes IP, Infraestrutura e Telecomunicações, em ambientes NOC e ISP.
+Analista de Redes, graduado em Defesa Cibernética, com atuação em Redes IP e Telecomunicações, em ambientes NOC e ISP.
 
 Este espaço é dedicado ao aprendizado e desenvolvimento prático em Redes e Infraestrutura. Aqui compartilho laboratórios, projetos e documentações envolvendo protocolos de comunicação, Routing & Switching, roteamento, tecnologias WAN e monitoramento de redes IP.
 
